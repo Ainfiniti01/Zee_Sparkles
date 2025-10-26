@@ -32,18 +32,12 @@ To get this project up and running on your local machine, follow these steps:
 
 ### Installation
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Ainfiniti01/Zee-sparkles.git
-   cd Zee-sparkles
-   ```
-
-2. **Install dependencies:**
+1. **Install dependencies:**
    ```bash
    npm install
    ```
 
-3. **Environment Variables:**
+2. **Environment Variables:**
    Create a `.env` file in the root directory based on `.env.example` (if available) and configure your environment variables.
 
 ## Running the Application
@@ -74,9 +68,6 @@ This will typically start the application on `http://localhost:3000`.
 ├── README.md               # Project README
 └── ...
 ```
-
-## Contributing
-Contributions are welcome! Please feel free to submit a pull request or open an issue.
 
 ## License
 This project is licensed under the MIT License.
