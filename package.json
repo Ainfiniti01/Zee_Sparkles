@@ -5,7 +5,7 @@
 	"scripts": {
 		"dev": "react-router dev",
 		"typecheck": "react-router typegen && tsc --noEmit",
-		"build": "cd apps/web && vite build",
+		"build": "vite build",
 		"predeploy": "mkdir dist && npm run build",
 		"deploy": "gh-pages -d dist"
 	},
@@ -63,6 +63,7 @@
 		"tailwind-merge": "^3.2.0",
 		"three": "^0.175.0",
 		"vaul": "^1.1.2",
+		"web": "file:../..",
 		"ws": "^8.18.2",
 		"yup": "^1.6.1",
 		"zustand": "^5.0.3"
