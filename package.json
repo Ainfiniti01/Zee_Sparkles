@@ -5,7 +5,7 @@
 	"scripts": {
 		"dev": "react-router dev",
 		"typecheck": "react-router typegen && tsc --noEmit",
-		"build": "node node_modules/vite/dist/node/cli.js build",
+		"build": "npx vite build",
 		"predeploy": "mkdir dist && npm run build",
 		"deploy": "gh-pages -d dist",
 		"postinstall": "find node_modules/.bin -type f -exec chmod +x {} \\;"
