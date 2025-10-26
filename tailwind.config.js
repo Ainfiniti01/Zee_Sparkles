@@ -1,4 +1,4 @@
-module.exports = {
+export default {
 	content: ['./src/**/*.{js,ts,jsx,tsx}'],
 	theme: {
 		fontFamily: {
@@ -1071,8 +1071,8 @@ module.exports = {
 				'noto-serif-jp': 'Noto Serif Jp',
 				'noto-serif-kr': 'Noto Serif Kr',
 				'noto-serif-kannada': 'Noto Serif Kannada',
-				'noto-serif-khitan-small-script': 'Noto Serif Khitan Small Script',
 				'noto-serif-khmer': 'Noto Serif Khmer',
+				'noto-serif-khitan-small-script': 'Noto Serif Khitan Small Script',
 				'noto-serif-khojki': 'Noto Serif Khojki',
 				'noto-serif-lao': 'Noto Serif Lao',
 				'noto-serif-makasar': 'Noto Serif Makasar',
