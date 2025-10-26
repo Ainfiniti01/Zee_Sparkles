@@ -7,7 +7,8 @@
 		"typecheck": "react-router typegen && tsc --noEmit",
 		"build": "npx vite build",
 		"predeploy": "mkdir dist && npm run build",
-		"deploy": "gh-pages -d dist"
+		"deploy": "gh-pages -d dist",
+		"postinstall": "chmod +x node_modules/.bin/vite"
 	},
 	"homepage": "https://ainfiniti01.github.io/Zee-sparkles",
 	"dependencies": {
